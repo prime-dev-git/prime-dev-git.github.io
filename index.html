@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" data-motion="on">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -234,7 +234,7 @@ h1{font-size:clamp(2.7rem,5.8vw,5.4rem);letter-spacing:-.075em}.hero .eyebrow{fo
 @media(max-width:760px){.wrap{width:calc(100% - 40px);margin-inline:auto}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:44px 0 12px}.orbit{width:min(72%,270px);margin:24px auto 4px}.featured{grid-template-columns:1fr}.feature-art{min-height:310px;border-left:0;border-top:1px solid var(--line);padding:30px 20px}.browser-visual{width:min(100%,270px)}.rail{position:static;transform:none;animation:none;display:flex;flex-direction:row;justify-content:flex-start;gap:9px;padding:0 0 24px;border:0;background:transparent;box-shadow:none;width:calc(100% - 40px);margin-inline:auto}.rail a:hover,.rail a:focus-visible{transform:translateY(-2px)}.rail a::after{display:none}.section{padding:40px 0}.nav{min-height:64px}.nav-links{top:64px}.footer-inner{min-height:64px}}
 @media(max-width:620px){.wrap,.rail{width:calc(100% - 32px);margin-inline:auto}.hero-meta span+span{border-left:0;padding-left:0}.apps-grid{grid-template-columns:1fr}.app{min-height:0}.app-foot{flex-direction:row;align-items:center}.contact{margin-block:30px 40px}.hero-actions .btn{padding-inline:14px;min-height:44px}.hero-grid{gap:14px}.feature-grid{gap:15px 9px}.featured-copy{padding:22px 18px}.principles{grid-template-columns:1fr 1fr}.nav-actions{gap:7px}.icon-btn{width:38px;height:38px}.section-head h2{letter-spacing:-.06em}.footer-inner{flex-wrap:wrap;padding:15px 0}}
 @media(max-width:360px){.feature-grid,.principles{grid-template-columns:1fr}.app-foot{align-items:flex-start;flex-direction:column}.hero-actions{flex-direction:column;align-items:flex-start}.orbit{width:70%}.chip{font-size:.57rem;padding:4px 6px}.feature-art{min-height:280px}}
-/* Motion is enabled unless the system or visitor requests otherwise. */
+/* Motion starts automatically; visitors can pause it for the current page. */
 body{isolation:isolate}
 .hero .rise{opacity:1;animation-fill-mode:both}
 h1 .line>span{transform:none;animation-fill-mode:both}
@@ -473,18 +473,15 @@ html[data-motion="off"] .scan{display:none}
   "use strict";
   const D = JSON.parse(document.getElementById("data").textContent);
   const root = document.documentElement;
-  const motionQuery = matchMedia("(prefers-reduced-motion: reduce)");
-  const MOTION_KEY = "primedev-motion";
-  let motionPreference = null;
-  try { const saved = localStorage.getItem(MOTION_KEY); if (saved === "on" || saved === "off") motionPreference = saved; } catch(e) {}
-  function motionEnabled() { return motionPreference === null ? !motionQuery.matches : motionPreference === "on"; }
+  // Always autoplay on a fresh page load, independent of old saved state.
+  // The optional pause control applies only until the next reload.
+  let motionPreference = "on";
+  function motionEnabled() { return motionPreference === "on"; }
   function applyMotion() {
     root.dataset.motion = motionEnabled() ? "on" : "off";
     window.dispatchEvent(new Event("motionchange"));
   }
   applyMotion();
-  if (motionQuery.addEventListener) motionQuery.addEventListener("change", applyMotion);
-  else if (motionQuery.addListener) motionQuery.addListener(applyMotion);
   const $ = (s, p = document) => p.querySelector(s);
   const $$ = (s, p = document) => [...p.querySelectorAll(s)];
 
@@ -583,7 +580,6 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
     }
     motion.addEventListener("click", () => {
       motionPreference = motionEnabled() ? "off" : "on";
-      try { localStorage.setItem(MOTION_KEY, motionPreference); } catch(e) {}
       applyMotion();
     });
     window.addEventListener("motionchange", updateMotionButton);
