@@ -4,8 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f7f8f5">
-<meta name="description" content="Michael — Software Developer">
-<title>Michael — Software Developer</title>
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="PrimeDEV — Apps & Software Development">
+<meta property="og:description" content="Independent software development and Android apps, including SurfPlus.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23315b48'/%3E%3Cpath d='m25 19-13 13 13 13m14-26 13 13-13 13M36 14 28 50' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>try { const t=localStorage.getItem('michael-portfolio-theme'); document.documentElement.dataset.theme=t==='dark'||t==='light'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); } catch(e) {}</script>
+<meta name="description" content="PrimeDEV — Independent software developer. Explore SurfPlus, AI Cookbook, LLM Connect, Labels and Upscaler for Android.">
+<title>PrimeDEV — Apps & Software Development</title>
 <style>
 :root{
   color-scheme:light;
@@ -211,6 +217,30 @@ footer{border-top:1px solid var(--line);background:color-mix(in srgb,var(--surfa
   h1 .line>span{transform:none}
   .scan{display:none}
 }
+
+/* ---------- Portfolio refresh ---------- */
+:root{--max:1180px;--radius:16px}
+body{min-width:0}
+.wrap{width:min(var(--max),calc(100% - 144px))}
+.skip-link{position:fixed;z-index:110;left:12px;top:12px;transform:translateY(-150%);background:var(--surface);padding:10px 16px;border:1px solid var(--accent);border-radius:8px}
+.skip-link:focus{transform:none}
+.nav{gap:16px;min-height:72px}.brand{font-size:1rem}.brand-mark{border-radius:9px}.nav-links{gap:28px}
+.hero{padding:clamp(52px,7vw,96px) 0 32px;overflow:hidden}.hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(25px,5vw,76px)}
+h1{font-size:clamp(2.7rem,5.8vw,5.4rem);letter-spacing:-.075em}.hero .eyebrow{font-size:.75rem}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.hero-meta{display:flex;flex-wrap:wrap;gap:9px 18px;margin-top:24px;color:var(--muted);font:600 .72rem ui-monospace,monospace}.hero-meta span+span{border-left:1px solid var(--line);padding-left:18px}
+.release-notice{display:flex;align-items:center;gap:9px;width:fit-content;max-width:100%;padding:7px 11px;margin-bottom:20px;border:1px solid var(--line);background:var(--surface);color:var(--accent);border-radius:8px;font-size:.75rem;font-weight:700}.release-notice svg{width:14px;height:14px;margin-left:4px}.release-notice:hover{border-color:var(--accent)}
+.release-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px var(--accent-soft);flex:none}
+.orbit{width:min(83%,360px)}.chip{font-size:.67rem}.section{padding:52px 0 64px}.section-head{margin-bottom:24px;padding-bottom:21px}.section-head h2{font-size:clamp(2.2rem,4.3vw,3.5rem)}.section-kicker{display:block;color:var(--accent);font:700 .67rem ui-monospace,monospace;letter-spacing:.13em}.section-desc{max-width:600px}
+.featured{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);overflow:hidden;scroll-margin-top:20px;border:1px solid var(--strong);box-shadow:var(--shadow);border-radius:var(--radius)}
+.featured-copy{padding:clamp(22px,4vw,40px);min-width:0}.featured-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.featured-icon{display:grid;place-items:center;width:55px;height:55px;background:var(--accent-soft);color:var(--accent);border:1px solid var(--line);border-radius:13px}.featured-icon svg{width:30px;height:30px}.release-tag{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-size:.72rem;font-weight:750;letter-spacing:.035em;text-transform:uppercase}.featured h3{font-size:clamp(2.5rem,5vw,4rem);line-height:1.02;letter-spacing:-.08em;margin:20px 0 5px}.featured-sub{font-size:clamp(1rem,2vw,1.24rem);font-weight:650;letter-spacing:-.025em;margin:0 0 12px}.featured-desc{margin:0;color:var(--muted);font-size:.9rem;line-height:1.75;max-width:560px}.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin:24px 0}.feature-item{display:flex;align-items:flex-start;gap:9px;min-width:0}.feature-symbol{display:grid;place-items:center;flex:none;width:32px;height:32px;color:var(--accent);background:var(--soft);border-radius:7px}.feature-symbol svg{width:17px;height:17px}.feature-item strong,.feature-item div>span{display:block}.feature-item strong{font-size:.78rem;line-height:1.35}.feature-item div>span{font-size:.72rem;color:var(--muted);line-height:1.45;margin-top:4px}.featured-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.featured-foot>span{font-size:.76rem;color:var(--muted)}.store-btn{min-height:46px}.store-btn svg:last-child,.app-foot .btn svg:last-child{width:13px;height:13px}
+.feature-art{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;min-width:0;position:relative;isolation:isolate;padding:35px 22px;background:radial-gradient(circle at 50% 45%,#375f4c,#142c23 75%);overflow:hidden;color:#e0f2e5;border-left:1px solid var(--line)}.feature-art::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background-image:linear-gradient(#b6e1c5 1px,transparent 1px),linear-gradient(90deg,#b6e1c5 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(ellipse,#000,transparent 75%)}.browser-visual{width:min(100%,300px);padding:12px;background:#132820;border:1px solid #729783;border-radius:19px;box-shadow:0 25px 60px #081a13aa;transform:rotate(-3deg);transition:transform .5s var(--ease)}.featured:hover .browser-visual{transform:rotate(0deg) translateY(-3px)}.browser-chrome{display:flex;justify-content:space-between;align-items:center;gap:7px;font:600 .62rem ui-monospace,monospace;letter-spacing:.13em;color:#aed2bd;margin-bottom:13px}.browser-chrome svg{width:15px;height:15px}.browser-dots{display:flex;gap:4px}.browser-dots i{display:block;width:5px;height:5px;border-radius:50%;background:#90b7a1}.browser-dots i:first-child{background:#e0c080}.browser-address{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:8px 10px;border:1px solid #456d57;border-radius:8px;font-size:.7rem;color:#c5dfce;background:#213d2f}.browser-address svg{width:13px;height:13px}.browser-address span{flex:1}.browser-viewport{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;margin:10px 0;padding:26px 8px 24px;border:1px solid #3e624f;border-radius:10px;background:radial-gradient(ellipse at top,#315641,#1b3427);text-align:center}.visual-globe{display:grid;place-items:center;width:66px;height:66px;border-radius:50%;border:1px solid #80b697;background:#264b38;margin-bottom:7px;box-shadow:0 0 0 9px #8bc5a41a}.visual-globe svg{width:37px;height:37px;color:#c8f3d6}.browser-viewport strong{font-size:1.55rem;letter-spacing:-.06em;line-height:1.1}.browser-viewport>span{font:500 .65rem ui-monospace,monospace;color:#b2d0bb}.browser-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.browser-tiles span{display:grid;place-items:center;padding:10px 0;border:1px solid #3e624f;border-radius:7px;background:#213a2d}.browser-tiles svg{width:17px;height:17px;color:#b4dec2}.visual-caption{font:600 .61rem ui-monospace,monospace;letter-spacing:.15em;color:#a9cdb6;text-align:center}
+.other-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:32px 0 14px}.other-head h3{font-size:1.12rem;letter-spacing:-.035em;margin:0}.other-head>span{font:600 .66rem ui-monospace,monospace;color:var(--muted);white-space:nowrap}.apps-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.app{min-height:245px;border-radius:var(--radius);padding:22px}.app h3{margin:16px 0 7px;font-size:1.28rem}.app p{font-size:.86rem;line-height:1.65}.app-foot{padding-top:19px}.app-foot .btn{white-space:nowrap;gap:7px}.app-icon{border-radius:11px;width:47px;height:47px}.app-icon svg{width:23px;height:23px}.tag{max-width:100%;text-align:right}.stack{min-width:0}.stk{overflow-wrap:anywhere}.panel,.contact{border-radius:var(--radius)}.contact{scroll-margin-top:20px}.footer-inner{justify-content:space-between;gap:14px}.back-top{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}.back-top svg{width:15px;height:15px;transform:rotate(-90deg)}
+.rail{right:12px;padding:7px;border-radius:13px}.rail a{width:38px;height:38px;border-radius:9px}.rail svg{width:19px;height:19px}
+@media(max-width:900px){.wrap{width:calc(100% - 100px)}.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:20px}.feature-grid{gap:13px 8px}.feature-item{gap:6px}.featured-copy{padding:24px}.feature-art{padding:24px 16px}.app-foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:760px){.wrap{width:calc(100% - 40px);margin-inline:auto}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:44px 0 12px}.orbit{width:min(72%,270px);margin:24px auto 4px}.featured{grid-template-columns:1fr}.feature-art{min-height:310px;border-left:0;border-top:1px solid var(--line);padding:30px 20px}.browser-visual{width:min(100%,270px)}.rail{position:static;transform:none;animation:none;display:flex;flex-direction:row;justify-content:flex-start;gap:9px;padding:0 0 24px;border:0;background:transparent;box-shadow:none;width:calc(100% - 40px);margin-inline:auto}.rail a:hover,.rail a:focus-visible{transform:translateY(-2px)}.rail a::after{display:none}.section{padding:40px 0}.nav{min-height:64px}.nav-links{top:64px}.footer-inner{min-height:64px}}
+@media(max-width:620px){.wrap,.rail{width:calc(100% - 32px);margin-inline:auto}.hero-meta span+span{border-left:0;padding-left:0}.apps-grid{grid-template-columns:1fr}.app{min-height:0}.app-foot{flex-direction:row;align-items:center}.contact{margin-block:30px 40px}.hero-actions .btn{padding-inline:14px;min-height:44px}.hero-grid{gap:14px}.feature-grid{gap:15px 9px}.featured-copy{padding:22px 18px}.principles{grid-template-columns:1fr 1fr}.nav-actions{gap:7px}.icon-btn{width:38px;height:38px}.section-head h2{letter-spacing:-.06em}.footer-inner{flex-wrap:wrap;padding:15px 0}}
+@media(max-width:360px){.feature-grid,.principles{grid-template-columns:1fr}.app-foot{align-items:flex-start;flex-direction:column}.hero-actions{flex-direction:column;align-items:flex-start}.orbit{width:70%}.chip{font-size:.57rem;padding:4px 6px}.feature-art{min-height:280px}}
+@media(prefers-reduced-motion:reduce){.browser-visual,.featured:hover .browser-visual{transform:none}.rail{animation:none}}
+
 </style>
 </head>
 <body>
@@ -220,98 +250,195 @@ footer{border-top:1px solid var(--line);background:color-mix(in srgb,var(--surfa
 
 <header class="topbar"><div class="wrap nav" id="nav"></div></header>
 
-<aside class="rail" id="rail" aria-label="Social links"></aside>
 
-<main>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<main id="main-content">
   <section class="hero" id="home"><div class="wrap hero-grid" id="hero"></div></section>
   <section class="section" id="apps"><div class="wrap" id="apps-box"></div></section>
   <section class="section" id="about"><div class="wrap" id="about-box"></div></section>
   <section class="wrap contact" id="contact"></section>
+<noscript><div class="wrap" style="padding:24px 0"><h1>PrimeDEV</h1><p>Explore my Android apps on Google Play:</p><ul><li><a href="https://play.google.com/store/apps/details?id=com.ai.surfplus&amp;hl=en">SurfPlus</a></li><li><a href="https://play.google.com/store/apps/details?id=com.ai.cookbook">AI Cookbook</a></li><li><a href="https://play.google.com/store/apps/details?id=com.ai.llm_connect">LLM Connect</a></li><li><a href="https://play.google.com/store/apps/details?id=com.product.labels">Labels</a></li><li><a href="https://play.google.com/store/apps/details?id=com.image.upscaler">Upscaler</a></li></ul></div></noscript>
 </main>
 
-<footer><div class="wrap footer-inner" id="footer"></div></footer>
+<footer><div class="wrap footer-inner" id="footer"></div><aside class="rail" id="rail" aria-label="Social links"></aside></footer>
 
 <!-- =====================================================
      EDITABLE CONTENT: change text, apps and links here
 ====================================================== -->
 <script type="application/json" id="data">
 {
-  "brand": { "mark": "PD", "name": "Prime", "suffix": "/DEV" },
+  "brand": {
+    "mark": "PD",
+    "name": "Prime",
+    "suffix": "/DEV"
+  },
   "nav": [
-    { "label": "Apps", "href": "#apps" },
-    { "label": "About", "href": "#about" },
-    { "label": "Contact", "href": "#contact" }
+    {
+      "label": "Apps",
+      "href": "#apps"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
   ],
   "hero": {
     "eyebrow": "Independent software developer",
-    "lines": ["Building ideas", "into software."],
-    "description": "I’m PrimeDEV, a software developer building useful products across mobile, web, automation and AI.",
-    "button": { "label": "Explore my apps", "href": "#apps" }
+    "lines": [
+      "Building ideas",
+      "into software."
+    ],
+    "description": "I’m PrimeDEV, an independent software developer building mobile apps, web platforms and practical tools for AI, automation and everyday productivity.",
+    "button": {
+      "label": "Explore my apps",
+      "href": "#apps"
+    }
   },
   "apps": {
     "title": "Apps & projects.",
-    "description": "Mobile engineering, AI development and practical productivity tools.",
+    "description": "Explore my Android apps, from developer utilities and AI workspaces to everyday creative and productivity tools.",
     "items": [
       {
-        "name": "AI Cookbook", "type": "AI Development", "icon": "book", "stack": "FLUTTER · PYTHON · LLM",
+        "name": "SurfPlus",
+        "type": "Web Browser",
+        "icon": "browser",
+        "stack": "FLUTTER · ANDROID WEBVIEW · MCP",
+        "description": "An Android browser for everyday browsing and advanced workflows. Organize tabs into workspaces, manage downloads, save pages for offline reading, and explore developer tools, userscripts and supported extensions.",
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.ai.surfplus&hl=en",
+        "featured": true,
+        "release": "Latest release",
+        "features": [
+          {
+            "icon": "layers",
+            "title": "Workspaces",
+            "description": "Organize tabs, bookmarks and history."
+          },
+          {
+            "icon": "download",
+            "title": "Downloads",
+            "description": "Manage files and resume transfers."
+          },
+          {
+            "icon": "code",
+            "title": "Developer tools",
+            "description": "Inspect pages and network activity."
+          },
+          {
+            "icon": "plug",
+            "title": "Extensions & MCP",
+            "description": "Userscripts and optional local automation."
+          }
+        ]
+      },
+      {
+        "name": "AI Cookbook",
+        "type": "AI Development",
+        "icon": "book",
+        "stack": "FLUTTER · PYTHON · LLM",
         "description": "A toolkit for engineers and AI enthusiasts. Fine-tune specialized models with LoRA, explore reasoning and function-calling workflows, convert LoRA adapters to GGUF, and run or serve models locally.",
-        "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.ai.cookbook"
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.ai.cookbook"
       },
       {
-        "name": "LLM Connect", "type": "AI Workspace", "icon": "cpu", "stack": "FLUTTER · LOCAL AI",
+        "name": "LLM Connect",
+        "type": "AI Workspace",
+        "icon": "cpu",
+        "stack": "FLUTTER · LOCAL AI",
         "description": "An offline AI runner, multi-provider client, agent platform, local API server, Ubuntu terminal and hardware benchmark tool for Android. Local and cloud AI in one private workspace.",
-        "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.ai.llm_connect"
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.ai.llm_connect"
       },
       {
-        "name": "Labels", "type": "Design & Print", "icon": "tag", "stack": "FLUTTER · EDITOR",
+        "name": "Labels",
+        "type": "Design & Print",
+        "icon": "tag",
+        "stack": "FLUTTER · EDITOR",
         "description": "Design and print labels from your phone, from simple price tags to shipping labels. Customize text, shapes, barcodes, QR codes, images and layouts in a full editing workspace.",
-        "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.product.labels"
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.product.labels"
       },
-       {
-        "name": "Upscaler", "type": "Photo Enhancement", "icon": "upscaler", "stack": "FLUTTER · ON-DEVICE MODELS",
+      {
+        "name": "Upscaler",
+        "type": "Photo Enhancement",
+        "icon": "upscaler",
+        "stack": "FLUTTER · ON-DEVICE MODELS",
         "description": "Turn blurry, low-resolution photos into sharper, clearer images. Upscaler enhances details and boosts resolution, helping your favorite pictures look their best wherever you share or display them.",
-        "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.image.upscaler"
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.image.upscaler"
       }
     ]
   },
   "about": {
-    "title": ["Curious by nature.", "Builder by choice."],
+    "title": [
+      "Curious by nature.",
+      "Builder by choice."
+    ],
     "description": "Engineering, experimentation, and an interest in making technology genuinely useful.",
     "panels": [
       {
         "title": "What I do",
         "description": "I work across the stack: designing interfaces, building backend services, developing mobile apps and experimenting with AI-powered workflows. I keep the experience clear and the technology underneath dependable.",
-        "skills": ["Flutter & Dart","Python","Rust","React","Next.js","MySQL","Linux","AWS & Cloud","AI / LLMs","Android","REST APIs","Docker"]
+        "skills": [
+          "Flutter & Dart",
+          "Python",
+          "Rust",
+          "React",
+          "Next.js",
+          "MySQL",
+          "Linux",
+          "AWS & Cloud",
+          "AI / LLMs",
+          "Android",
+          "REST APIs",
+          "Docker"
+        ]
       },
       {
         "title": "How I think about software",
         "description": "Good software solves a real problem, feels intuitive, and stays maintainable as it grows. I value thoughtful details, efficient systems and learning by shipping.",
         "principles": [
-          { "title": "Useful first", "description": "Start with the problem." },
-          { "title": "Built to last", "description": "Care about the foundations." },
-          { "title": "Keep exploring", "description": "Learn, test, improve." },
-          { "title": "Make it clear", "description": "Simple beats complicated." }
+          {
+            "title": "Useful first",
+            "description": "Start with the problem."
+          },
+          {
+            "title": "Built to last",
+            "description": "Care about the foundations."
+          },
+          {
+            "title": "Keep exploring",
+            "description": "Learn, test, improve."
+          },
+          {
+            "title": "Make it clear",
+            "description": "Simple beats complicated."
+          }
         ]
       }
     ]
   },
- "socials": [
-  {
-    "name": "TikTok",
-    "url": "https://www.tiktok.com/@prime.dev.x?lang=en",
-    "icon": "tiktok"
-  },
-  {
-    "name": "X (Formally Twitter)",
-    "url": "https://x.com/PrimeDev_x",
-    "icon": "x"
-  },
-  {
-    "name": "GitHub",
-    "url": "https://github.com/prime-dev-git",
-    "icon": "github"
-  }
-],
+  "socials": [
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@prime.dev.x?lang=en",
+      "icon": "tiktok"
+    },
+    {
+      "name": "X (formerly Twitter)",
+      "url": "https://x.com/PrimeDev_x",
+      "icon": "x"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/prime-dev-git",
+      "icon": "github"
+    }
+  ],
   "contact": {
     "title": "Have a project in mind?",
     "description": "Let’s talk about what you’re building.",
@@ -319,7 +446,12 @@ footer{border-top:1px solid var(--line);background:color-mix(in srgb,var(--surfa
     "email": "michaelodonkor8@gmail.com"
   },
   "footer": "© {year} PrimeDEV. Designed & built with care.",
-  "ui": { "toDark": "Switch to dark mode", "toLight": "Switch to light mode", "open": "Open navigation", "close": "Close navigation" }
+  "ui": {
+    "toDark": "Switch to dark mode",
+    "toLight": "Switch to light mode",
+    "open": "Open navigation",
+    "close": "Close navigation"
+  }
 }
 </script>
 
@@ -333,6 +465,12 @@ footer{border-top:1px solid var(--line);background:color-mix(in srgb,var(--surfa
   const $$ = (s, p = document) => [...p.querySelectorAll(s)];
 
   const ICONS = {
+    browser:'<circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M8 9v12M11 14h6m-3-3v6"/>',
+    layers:'<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>',
+    code:'<path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/>',
+    plug:'<path d="M9 3v5m6-5v5M7 8h10v4a5 5 0 0 1-10 0V8Zm5 9v4"/>',
+    play:'<path d="M5 3.5 20 12 5 20.5V3.5Z"/>',
+    external:'<path d="M13 5h6v6m0-6-9 9M19 13v6H5V5h6"/>',
     arrow:'<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
     download:'<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>',
     mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/>',
@@ -418,7 +556,9 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
     $$("a", nav).forEach(a => a.addEventListener("click", () => {
       nav.classList.remove("open");
       menu.setAttribute("aria-expanded", "false");
+      menu.setAttribute("aria-label", D.ui.open);
     }));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { nav.classList.remove("open"); menu.setAttribute("aria-expanded", "false"); menu.setAttribute("aria-label", D.ui.open); menu.focus(); } });
 
     const KEY = "michael-portfolio-theme";
     const meta = $('meta[name="theme-color"]');
@@ -433,7 +573,7 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
       if (save) { try { localStorage.setItem(KEY, t); } catch (e) {} }
       window.dispatchEvent(new Event("themechange"));
     }
-    let t = "light";
+    let t = root.dataset.theme || "light";
     try { const s = localStorage.getItem(KEY); if (s === "dark" || s === "light") t = s; } catch (e) {}
     setTheme(t, false);
     theme.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark", true));
@@ -473,8 +613,19 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
     actions.style.setProperty("--d", 4);
     const btn = link(h.button.label, h.button.href, "btn");
     btn.append(icon("arrow"));
+    const release = D.apps.items.find(a => a.featured);
     actions.append(btn);
-    copy.append(eb, title, lead, actions);
+    if (release) { const secondary = link("Latest release", "#surfplus", "btn ghost"); secondary.append(icon("arrow")); actions.append(secondary); }
+    const stats = el("div", "hero-meta rise");
+    stats.style.setProperty("--d", 5);
+    stats.append(el("span", "", D.apps.items.length + " published apps"), el("span", "", "Mobile · Web · AI"));
+    if (release) {
+      const notice = link("", "#surfplus", "release-notice rise");
+      notice.style.setProperty("--d", 0);
+      notice.append(el("span", "release-dot"), el("span", "", "New on Google Play: " + release.name), icon("arrow"));
+      copy.append(notice);
+    }
+    copy.append(eb, title, lead, actions, stats);
 
 
     const skills = D.about.panels[0].skills;
@@ -503,22 +654,69 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
   /* ---------- Apps (now first) ---------- */
   function renderApps() {
     const box = $("#apps-box"), d = D.apps;
-    box.append(head([d.title], d.description));
+    const header = head([d.title], d.description);
+    header.prepend(el("span", "section-kicker", "01 / PRODUCT COLLECTION"));
+    box.append(header);
+    const featured = d.items.find(a => a.featured);
+    const storeLink = (a, cls) => {
+      const dl = link("", a.url, cls);
+      dl.append(icon("play"), el("span", "", "Google Play"), icon("external"));
+      dl.setAttribute("aria-label", "View " + a.name + " on Google Play (opens in a new tab)");
+      return dl;
+    };
+    if (featured) {
+      const a = featured;
+      const card = el("article", "featured card");
+      card.id = "surfplus";
+      const info = el("div", "featured-copy");
+      const top = el("div", "featured-top");
+      const mark = el("span", "featured-icon"); mark.append(icon(a.icon));
+      const tag = el("span", "release-tag"); tag.append(el("span", "release-dot"), a.release);
+      top.append(mark, tag);
+      const title = el("h3", "", a.name);
+      const sub = el("p", "featured-sub", "Your browser. Your workspace.");
+      const desc = el("p", "featured-desc", a.description);
+      const features = el("div", "feature-grid");
+      a.features.forEach(f => {
+        const item = el("div", "feature-item");
+        const symbol = el("span", "feature-symbol"); symbol.append(icon(f.icon));
+        const words = el("div"); words.append(el("strong", "", f.title), el("span", "", f.description));
+        item.append(symbol, words); features.append(item);
+      });
+      const foot = el("div", "featured-foot");
+      foot.append(storeLink(a,"btn store-btn"), el("span", "", "Available for Android"));
+      info.append(top, title, sub, desc, features, foot);
+      // An abstract browser illustration, not a screenshot of the app.
+      const art = el("div", "feature-art"); art.setAttribute("aria-hidden","true");
+      const visual = el("div", "browser-visual");
+      const chrome = el("div", "browser-chrome");
+      const dots = el("div", "browser-dots"); for(let i=0;i<3;i++) dots.append(el("i"));
+      chrome.append(dots, el("span", "", "SURFPLUS"), icon("layers"));
+      const address = el("div", "browser-address"); address.append(icon("website"), el("span", "", "Explore the web"), icon("arrow"));
+      const viewport = el("div", "browser-viewport");
+      const globe = el("div", "visual-globe"); globe.append(icon("website"));
+      viewport.append(globe, el("strong", "", "Go further."), el("span", "", "Browse · Build · Explore"));
+      const tiles = el("div", "browser-tiles");
+      ["layers","download","code","plug"].forEach(n=>{const tile=el("span");tile.append(icon(n));tiles.append(tile)});
+      visual.append(chrome,address,viewport,tiles);
+      const cap=el("div", "visual-caption", "BROWSER / PRODUCT CONCEPT");
+      art.append(visual,cap);
+      card.append(info,art); box.append(card);
+    }
+    const others = d.items.filter(a => !a.featured);
+    const otherHead = el("div", "other-head");
+    otherHead.append(el("h3", "", "More from PrimeDEV"), el("span", "", String(others.length).padStart(2,"0") + " / APPS"));
+    box.append(otherHead);
     const grid = el("div", "apps-grid");
-    d.items.forEach((a, i) => {
+    others.forEach((a, i) => {
       const card = el("article", "card app");
-      card.dataset.r = "";
-      card.style.setProperty("--i", i);
-      const ic = el("div", "app-icon");
-      ic.append(icon(a.icon));
-      const hd = el("div", "app-head");
-      hd.append(ic, el("span", "tag", a.type));
-      const dl = link(a.label, a.url, "btn small");
-      dl.append(icon("download"));
+      card.dataset.r = ""; card.style.setProperty("--i", i);
+      const ic = el("div", "app-icon"); ic.append(icon(a.icon));
+      const hd = el("div", "app-head"); hd.append(ic, el("span", "tag", a.type));
       const ft = el("div", "app-foot");
       const stack = el("span", "stack");
       a.stack.split("·").forEach(t => stack.append(el("span", "stk", t.trim())));
-      ft.append(stack, dl);
+      ft.append(stack, storeLink(a,"btn small ghost"));
       card.append(hd, el("h3", "", a.name), el("p", "", a.description), ft);
       grid.append(card);
     });
@@ -528,7 +726,7 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
   /* ---------- About ---------- */
   function renderAbout() {
     const box = $("#about-box"), d = D.about;
-    box.append(head(d.title, d.description));
+    const header = head(d.title, d.description); header.prepend(el("span", "section-kicker", "02 / ABOUT ME")); box.append(header);
     const grid = el("div", "about-grid");
     d.panels.forEach((p, i) => {
       const art = el("article", "card panel");
@@ -567,7 +765,9 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
     b.append(icon("mail"));
     box.append(copy, b);
     box.dataset.r = "";
-    $("#footer").append(el("span", "", D.footer.replace("{year}", new Date().getFullYear())));
+    const footer = $("#footer");
+    footer.append(el("span", "", D.footer.replace("{year}", new Date().getFullYear())));
+    const up = link("Back to top", "#home", "back-top"); up.append(icon("arrow")); footer.append(up);
   }
 
   /* ---------- Scroll reveal, progress, active nav ---------- */
@@ -607,6 +807,7 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
   /* ---------- Network background (nodes + links) ---------- */
   function setupNetwork() {
     const cv = $("#net"), ctx = cv.getContext("2d");
+    if (!ctx) return;
     let w, h, dpr, nodes = [], color = "49,91,72", raf, running = true;
 
     function readColor() {
@@ -653,18 +854,18 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
     function loop() { if (!running) return; draw(); raf = requestAnimationFrame(loop); }
 
     readColor(); resize(); draw();
-    if (!reduced) loop();
+    if (!reduced && !document.hidden) loop();
     addEventListener("resize", () => { resize(); draw(); });
     addEventListener("themechange", () => { readColor(); draw(); });
     document.addEventListener("visibilitychange", () => {
       if (reduced) return;
       running = !document.hidden;
-      if (running) loop(); else cancelAnimationFrame(raf);
+      cancelAnimationFrame(raf); if (running) loop();
     });
   }
 
   /* ---------- Init ---------- */
-  D.hero && (document.title = "Michael — Software Developer");
+  D.hero && (document.title = "PrimeDEV — Apps & Software Development");
   renderNav();
   renderRail();
   renderHero();
