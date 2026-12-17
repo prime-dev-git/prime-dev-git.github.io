@@ -6,11 +6,11 @@
 <meta name="theme-color" content="#f7f8f5">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="PrimeDEV — Apps & Software Development">
-<meta property="og:description" content="Independent software development and Android apps, including SurfPlus.">
+<meta property="og:description" content="Software development, mobile apps, web platforms and AI. Open to collaboration and new opportunities.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23315b48'/%3E%3Cpath d='m25 19-13 13 13 13m14-26 13 13-13 13M36 14 28 50' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script>try { const t=localStorage.getItem('michael-portfolio-theme'); document.documentElement.dataset.theme=t==='dark'||t==='light'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); } catch(e) {}</script>
-<meta name="description" content="PrimeDEV — Independent software developer. Explore SurfPlus, AI Cookbook, LLM Connect, Labels and Upscaler for Android.">
+<meta name="description" content="PrimeDEV — Software developer open to collaboration. Explore SurfPlus, AI Cookbook, LLM Connect, Labels and Upscaler for Android.">
 <title>PrimeDEV — Apps & Software Development</title>
 <style>
 :root{
@@ -300,12 +300,12 @@ html[data-motion="off"] .scan{display:none}
     }
   ],
   "hero": {
-    "eyebrow": "Independent software developer",
+    "eyebrow": "Software developer · Open to collaboration",
     "lines": [
       "Building ideas",
       "into software."
     ],
-    "description": "I’m PrimeDEV, an independent software developer building mobile apps, web platforms and practical tools for AI, automation and everyday productivity.",
+    "description": "I’m PrimeDEV, a software developer building mobile apps, web platforms and practical AI tools. I’m open to collaborating with developers, teams and organizations on meaningful projects and new opportunities.",
     "button": {
       "label": "Explore my apps",
       "href": "#apps"
@@ -453,9 +453,9 @@ html[data-motion="off"] .scan{display:none}
     }
   ],
   "contact": {
-    "title": "Have a project in mind?",
-    "description": "Let’s talk about what you’re building.",
-    "button": "Email me",
+    "title": "Let’s build something together.",
+    "description": "Open to team projects, open-source contributions, technical partnerships and new opportunities. Have an idea? Let’s connect and explore what we can build together.",
+    "button": "Get in touch",
     "email": "michaelodonkor8@gmail.com"
   },
   "footer": "© {year} PrimeDEV. Designed & built with care.",
@@ -654,7 +654,7 @@ tiktok: '<path d="M12 2v13.5a4.5 4.5 0 1 1-4-4.47"/><path d="M12 2c.5 3.5 2.5 5.
     btn.append(icon("arrow"));
     const release = D.apps.items.find(a => a.featured);
     actions.append(btn);
-    if (release) { const secondary = link("Latest release", "#surfplus", "btn ghost"); secondary.append(icon("arrow")); actions.append(secondary); }
+    const secondary = link("Let’s collaborate", "#contact", "btn ghost"); secondary.append(icon("arrow")); actions.append(secondary);
     const stats = el("div", "hero-meta rise");
     stats.style.setProperty("--d", 5);
     stats.append(el("span", "", D.apps.items.length + " published apps"), el("span", "", "Mobile · Web · AI"));
